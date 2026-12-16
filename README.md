@@ -90,7 +90,7 @@ python train.py
 python app.py
 ```
 
-While `app.py` is running, open `http://127.0.0.1:5000` in your browser. This is a local address, so it only works on the computer where the app is running.
+Then open http://127.0.0.1:5000 in your browser.
 
 ---
 
